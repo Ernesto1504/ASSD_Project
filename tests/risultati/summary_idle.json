@@ -1,0 +1,43 @@
+{
+    "metadata": {
+        "machine": "DL380A",
+        "start_timestamp": 1796028503.5598958,
+        "end_timestamp": 1796028803.5702357,
+        "duration_seconds": 300,
+        "scrape_interval_seconds": 15
+    },
+    "energy_and_power": {
+        "server_total_energy_wh": 25.5375,
+        "server_avg_power_w": 306.45,
+        "cpu_energy_wh": 4.3792,
+        "cpu_avg_power_w": 52.55,
+        "other_components_avg_power_w": 253.9,
+        "lcp_cooling_avg_power_w": 1531.4,
+        "lcp_cooling_energy_wh": 127.6167,
+        "system_total_energy_wh": 153.1542
+    },
+    "compute_and_memory": {
+        "avg_cpu_utilization_pct": 12.55,
+        "max_cpu_utilization_pct": 15.0,
+        "avg_memory_bus_utilization_pct": 4.5,
+        "avg_cpu_frequency_mhz": 462.85
+    },
+    "thermal_and_cooling": {
+        "avg_server_delta_t_celsius": 5.25,
+        "avg_lcp_fan_speed_rpm": 1618.75,
+        "avg_lcp_compressor_current_a": 4.03
+    },
+    "sci_framework": {
+        "energy_kwh_E": 0.153154,
+        "carbon_intensity_g_kwh_I": 250.0,
+        "operational_emissions_g_co2eq_O": 38.2885,
+        "embodied_emissions_M": "Excluded (Hardware lifecycle data not exposed by iLO)",
+        "functional_unit_R_tokens": 1.0,
+        "sci_score_g_co2eq_per_token": 38.288542,
+        "server_only": {
+            "energy_kwh_E": 0.025538,
+            "operational_emissions_g_co2eq_O": 6.3844,
+            "sci_g_co2eq_per_unit": 6.384375
+        }
+    }
+}
