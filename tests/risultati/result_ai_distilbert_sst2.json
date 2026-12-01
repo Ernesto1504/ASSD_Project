@@ -1,0 +1,36 @@
+{
+    "test": "ai_distilbert_sst2",
+    "model": "distilbert-base-uncased-finetuned-sst-2-english",
+    "window": {
+        "start": 1796028994.11,
+        "end": 1796029294.13,
+        "duration_s": 300.0200002193451
+    },
+    "workload": {
+        "tokens_R": 239096.0,
+        "queries": 9505.0,
+        "latency_s_per_query": 0.0312,
+        "correct": 8652
+    },
+    "server_only": {
+        "energy_wh": 27.5042,
+        "avg_power_w": 330.05,
+        "j_per_query": 10.417161493950553,
+        "j_per_token": 0.4141228627831499,
+        "sci_g_per_token": 2.9e-05
+    },
+    "server_plus_lcp": {
+        "energy_wh": 154.8042,
+        "avg_power_w": 1857.526563537633,
+        "j_per_query": 58.63178537611783,
+        "j_per_token": 2.330842506775521,
+        "sci_g_per_token": 0.000162
+    },
+    "net_vs_idle": {
+        "idle_power_w": 306.45,
+        "extra_power_w": 23.600000000000023,
+        "energy_wh": 1.964997481328254,
+        "j_per_query": 0.7442389198087023,
+        "j_per_token": 0.02958640434294892
+    }
+}
