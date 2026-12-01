@@ -1,0 +1,36 @@
+{
+    "test": "ai_qwen15_supergpqa",
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "window": {
+        "start": 1796030975.63,
+        "end": 1796031294.81,
+        "duration_s": 319.1799998283386
+    },
+    "workload": {
+        "tokens_R": 177.0,
+        "queries": 50.0,
+        "latency_s_per_query": 6.3833,
+        "correct": 13
+    },
+    "server_only": {
+        "energy_wh": 29.15,
+        "avg_power_w": 333.14,
+        "j_per_query": 2098.8,
+        "j_per_token": 592.8813559322034,
+        "sci_g_per_token": 0.041172
+    },
+    "server_plus_lcp": {
+        "energy_wh": 164.3199,
+        "avg_power_w": 1853.3480804503674,
+        "j_per_query": 11831.0328,
+        "j_per_token": 3342.099661016949,
+        "sci_g_per_token": 0.23209
+    },
+    "net_vs_idle": {
+        "idle_power_w": 306.45,
+        "extra_power_w": 26.689999999999998,
+        "energy_wh": 1.9798025146126719,
+        "j_per_query": 142.54578105211237,
+        "j_per_token": 40.26716978873231
+    }
+}

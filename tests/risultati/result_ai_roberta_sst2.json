@@ -1,0 +1,36 @@
+{
+    "test": "ai_roberta_sst2",
+    "model": "siebert/sentiment-roberta-large-english",
+    "window": {
+        "start": 1796029450.18,
+        "end": 1796029750.29,
+        "duration_s": 300.1099998950958
+    },
+    "workload": {
+        "tokens_R": 32108.0,
+        "queries": 1289.0,
+        "latency_s_per_query": 0.2325,
+        "correct": 1192
+    },
+    "server_only": {
+        "energy_wh": 27.525,
+        "avg_power_w": 330.3,
+        "j_per_query": 76.87354538401861,
+        "j_per_token": 3.086146754702878,
+        "sci_g_per_token": 0.000214
+    },
+    "server_plus_lcp": {
+        "energy_wh": 154.825,
+        "avg_power_w": 1857.2190203419748,
+        "j_per_query": 432.40496508921643,
+        "j_per_token": 17.35922511523608,
+        "sci_g_per_token": 0.001206
+    },
+    "net_vs_idle": {
+        "idle_power_w": 306.45,
+        "extra_power_w": 23.850000000000023,
+        "energy_wh": 1.9781362589299682,
+        "j_per_query": 5.52466294193009,
+        "j_per_token": 0.22179178186582427
+    }
+}
